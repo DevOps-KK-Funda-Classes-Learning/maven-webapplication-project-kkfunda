@@ -100,13 +100,13 @@
 	    <repository>
 	      <id>nexus</id>
 	      <name>KK FUNDA Releases Nexus Repository</name>
-	      <url>http://15.134.134.230:8081/repository/jio-Release/</url>
+	      <url>http://13.239.114.171:8081/repository/jio-Release/</url>
 	    </repository>
 	    
 	    <snapshotRepository>
 	      <id>nexus</id>
 	      <name>KK FUNDA Snapshot Nexus Repository </name>
-	      <url>http://15.134.134.230:8081/repository/Jio-Snapshot/</url>
+	      <url>http://13.239.114.171:8081/repository/Jio-Snapshot/</url>
 	    </snapshotRepository>
 	    
 	</distributionManagement>
